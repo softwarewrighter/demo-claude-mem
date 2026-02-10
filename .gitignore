@@ -1,0 +1,5 @@
+/target
+/static/pkg
+/static/index.html
+/static/favicon.ico
+*.wasm
